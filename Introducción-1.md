@@ -1,0 +1,1 @@
+teoría necesaria, breve descripción del proyecto y qué es lo que se espera en el escrito.
