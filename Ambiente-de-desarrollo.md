@@ -1,0 +1,5 @@
+software de terceros que se utilizó en el desarrollo
+del proyecto Esto incluye frameworks, bibliotecas externas o principales,
+aplicaciones de terceros, herramientas de desarrollo.
+
+
